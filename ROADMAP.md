@@ -49,5 +49,7 @@
 ## 📅 Daily Check-In Log
 - **Day 0 (Nov 27, 2026):** ✅ Locked in Python, created GitHub repo `software-engineering-journey`, and finalized Master Blueprint.
 - **Day 1 (Nov 28, 2026):** ✅ Set up Helsinki MOOC + VS Code TMC, completed Part 1 Section 1 (100% green tests).
+- **Day 2 (Nov 29, 2026):** ✅ Completed Helsinki Python MOOC Part 1 Section 2 (User Input & String Concatenation) + background survey.
+
 
 
